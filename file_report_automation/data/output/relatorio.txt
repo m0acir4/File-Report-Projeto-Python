@@ -1,0 +1,8 @@
+RELATÓRIO FINAL
+
+Total de registros lidos: 4
+Registros válidos: 3
+Registros inválidos: 1
+
+Total de vendas: R$ 76.40
+Ticket médio: R$ 25.47
